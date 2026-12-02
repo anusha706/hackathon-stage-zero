@@ -1,5 +1,5 @@
 # Stage 0 deployment
 Team ID: solo-practice
-Production: YOUR_VERCEL_URL
-API: https://hackathon-stage-zero.vercel.app/api/health
+Production: https://hackathon-stage-zero-tjmc.vercel.app
+API: https://hackathon-stage-zero-tjmc.vercel.app/api/health
 Public page and API tested.
